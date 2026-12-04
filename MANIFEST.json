@@ -1,0 +1,131 @@
+{
+  "kit": "call-desk",
+  "version": "1.0.0",
+  "files": {
+    "BUILD-PROMPT.md": {
+      "sha256": "868d474fbfc552673bfebae68c0917791e4d40604a6a56966a8d4edeee661816",
+      "bytes": 3435
+    },
+    "KEYS.md": {
+      "sha256": "86497313d982cf3ac7a51827829519b6b14114f2cf426133b5cc95898bcf6015",
+      "bytes": 1704
+    },
+    "README.md": {
+      "sha256": "672a13b0f4472a33a549a1be114bbf390cabc041ddb27d17c7e000575312fc45",
+      "bytes": 3988
+    },
+    "VERSION": {
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "bytes": 6
+    },
+    "connect-prompt/speed-to-lead-connect-prompt.md": {
+      "sha256": "7fa45d87e272794efbec7dad7b7fe265f18f6825672127210fddcd1022d1cf37",
+      "bytes": 10703
+    },
+    "executor/MEMBER-EXECUTOR.md": {
+      "sha256": "fff6e2b80d49f66c205059ca1f4efc4d737e7ebd6f0bf0e23cdbe4f31b8ef008",
+      "bytes": 3757
+    },
+    "executor/gate.py": {
+      "sha256": "83dd7063a6612f29055338e98c45ee5b853406a45a600c3e8a3ae92cd89098dd",
+      "bytes": 2062
+    },
+    "setup/PREREQUISITES.md": {
+      "sha256": "e1c3295a0bb2e8ef537c0bd3be2cba63f61d72ad0a4325fc9ad0080c0f37c3d8",
+      "bytes": 3311
+    },
+    "skills/ninety-nine-nine/SKILL.md": {
+      "sha256": "4c7a0e9c01bdf6351eed1b1eb181257510711cedc322fcdc5aafbcaaae4c8e25",
+      "bytes": 10877
+    },
+    "space/DATA-PLAN.md": {
+      "sha256": "c91dbb807c4fa3b8c5a7ef174e257f258e52b71987219ebfcaf620ce5e67465b",
+      "bytes": 2972
+    },
+    "space/bunfig.toml": {
+      "sha256": "77c99038fe2cbbdb274e3b324fc20cd0a02a3d3c1db2674d8703e0d2c8b7145e",
+      "bytes": 497
+    },
+    "space/client/build.mjs": {
+      "sha256": "e828666e5d505cbc481c7ddddd0d16000832fc26faf4177f3e312db2fdf1c4cc",
+      "bytes": 361
+    },
+    "space/client/index.html": {
+      "sha256": "aa0bef24ca1b6ff72b193502eda0f45c4b9de5505f868b14f4d8c011bd6cb169",
+      "bytes": 592
+    },
+    "space/client/src/App.tsx": {
+      "sha256": "4edc01b2efb6a85eee914d4595a0cf12b4eed78b3a78dfaea8e47ef243e8527c",
+      "bytes": 25748
+    },
+    "space/client/src/api.ts": {
+      "sha256": "b37eff4d0ae161ae983d7fe49eab48f352dd64b832deb93d6298d7e689885f69",
+      "bytes": 935
+    },
+    "space/client/src/globals.d.ts": {
+      "sha256": "35d26ea66c86da9701e4f4b467913481ffeae910761cea34c775c5dacb7f8eaa",
+      "bytes": 24
+    },
+    "space/client/src/main.tsx": {
+      "sha256": "300d8cb852036ce595743f0941fe91a34f16714730d40718ff6712e6d9253b2a",
+      "bytes": 1151
+    },
+    "space/client/src/theme.css": {
+      "sha256": "c363db5a7c96b7cd2eae7fe9e16a01661fb8cee47347b90553e037dd3b2cc17e",
+      "bytes": 2211
+    },
+    "space/client/tsconfig.json": {
+      "sha256": "d9cc6609a832013b9cdb0d81c0c997a426e20b94c93fee3fa1472916bb42c971",
+      "bytes": 430
+    },
+    "space/drizzle/0001_initial.sql": {
+      "sha256": "f80c5bf6f7a9bf54eda650a2ac2fcc4390051e8c56a52d5be51e5cbf641b7ba9",
+      "bytes": 118
+    },
+    "space/drizzle/0002_call_desk_tables.sql": {
+      "sha256": "459f66a31d8853431d723b54f2b029a506aaf621374d855e51a6935a37194897",
+      "bytes": 959
+    },
+    "space/drizzle/0003_add_demo_mode_fields.sql": {
+      "sha256": "fec243c9e43cf5b771361c7e360e252da06d51ed6c83da525eec48db6391a532",
+      "bytes": 468
+    },
+    "space/drizzle/0004_add_speed_to_lead_fields.sql": {
+      "sha256": "1a809e8561ab5051744b5ed509acf3adde02d7c0903fd85d498377a2519f87be",
+      "bytes": 722
+    },
+    "space/drizzle/meta/_journal.json": {
+      "sha256": "010a4732cbfda1f0701e20d8a81fc40efa9ad6ee0dd32d8f53e9adcdb659cc55",
+      "bytes": 641
+    },
+    "space/package.json": {
+      "sha256": "3f42f4bad20a052264fe3a56a20793b054b13cbc17f98dda933692f28a926392",
+      "bytes": 943
+    },
+    "space/server/src/actions.ts": {
+      "sha256": "9f0ff17c6b9bcf2f8efdb8500fa0fa3a1aa947525019364db3332d1c031f7233",
+      "bytes": 30503
+    },
+    "space/server/src/schema.ts": {
+      "sha256": "5fd0cdd443b892c3e4bbdd7233b4e41e0015546f4a54da71630b8b6879f79f0d",
+      "bytes": 3114
+    },
+    "space/server/tsconfig.json": {
+      "sha256": "5698f6c130a85287640ab69e8ea859d49aba21266333a68494afc52e92c335a5",
+      "bytes": 343
+    },
+    "space/space.json": {
+      "sha256": "aab4346e6c2119a7c549ebae8ba1f3335db07a65240dead3d05c44b0bacfc9bd",
+      "bytes": 163
+    },
+    "space/tsconfig.base.json": {
+      "sha256": "1000b5fb48cee172a53a1ad37c821330b3f48b227f4fc580070b393e1d80ba1f",
+      "bytes": 635
+    },
+    "verify/run_fixtures.py": {
+      "sha256": "7af9253e0413b3d2ff3e6476dea3f71659b39b6b6b23e5f9afee6e700fd81147",
+      "bytes": 5853
+    }
+  },
+  "file_count": 31
+}
